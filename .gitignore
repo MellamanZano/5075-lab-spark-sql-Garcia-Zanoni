@@ -1,0 +1,7 @@
+metastore_db/
+spark-warehouse/
+derby.log
+*.log
+checkpoints/
+__pycache__/
+.ipynb_checkpoints/
